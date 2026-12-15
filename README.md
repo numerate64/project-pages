@@ -14,6 +14,7 @@ https://numerate64.github.io/project-pages/
 
 ## Listed Sites
 
+- Dinner Planner
 - Gobble Wobble 5K Results
 - Technical Debt
 - AI Huddle
