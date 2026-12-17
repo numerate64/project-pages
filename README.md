@@ -16,6 +16,7 @@ https://numerate64.github.io/project-pages/
 
 - Dinner Planner
 - Gobble Wobble 5K Results
+- Jenifer Ruff Reading List
 - Technical Debt
 - AI Huddle
 - AI Fluency
